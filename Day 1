@@ -1,0 +1,57 @@
+Install & Understand Environment
+
+Learn:
+
+what Python is
+
+interpreter vs compiler
+
+install Python
+
+install VS Code
+
+install Git
+
+Do:
+
+run python from terminal
+
+run a .py file
+
+print("hello world") from terminal
+
+Terminal Survival Skills
+
+Commands you must know:
+
+pwd
+ls / dir
+cd
+mkdir
+rm
+touch
+clear
+
+
+Task:
+Create folder structure entirely via terminal:
+
+ai-journey/
+ ├── week1/
+ ├── notes/
+ └── projects/
+
+Day 3 — Git (Very Important)
+
+Learn:
+
+git init
+git add
+git commit
+git log
+git status
+
+
+Task:
+Create GitHub repo → push code
+(You will commit every single day from now)
